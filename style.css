@@ -520,7 +520,7 @@ img {
 .section-title::after {
     content: '';
     display: block;
-    width: 80px;
+    width: 250px;
     height: 4px;
     background: var(--gradient-bright);
     margin: 1rem auto 0;
